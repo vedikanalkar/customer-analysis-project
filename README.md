@@ -1,92 +1,64 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
+# 👨🏻‍💻 Customer Shopping Behavior Analysis Project
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+This project demonstrates an end-to-end data analytics workflow where I analyzed customer shopping behavior using Python, SQL, and Power BI. The project covers all key stages of data analysis including data cleaning, exploration, querying, visualization, and reporting.
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
-
+---
 
 ## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+The goal of this project is to analyze customer shopping data and generate meaningful business insights by:
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+✅ Data Preparation & Exploratory Data Analysis (Python): Cleaned and explored the dataset to understand patterns and trends.
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+✅ Data Analysis (SQL): Wrote SQL queries to analyze customer segments, spending behavior, and purchasing patterns.
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+✅ Visualization & Insights (Power BI): Built an interactive dashboard to visualize key insights and trends.
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+✅ Report and Presentation: Summarized findings and created reports for better understanding of customer behavior.
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
+---
 
-## 🛠️ How to Use This Project
+## 🔄 Project Workflow
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+1. Data Cleaning and Exploration using Python  
+2. Data Storage and Querying using SQL  
+3. Data Visualization using Power BI  
+4. Insight Generation and Reporting  
 
-    This file contains:
+---
 
-      - Data Import
+## 🛠️ Tools Used
+- Python (Pandas, NumPy)
+- SQL
+- Power BI
+- Jupyter Notebook
 
-      - Data exploration
+---
 
-      - Data cleaning
+## 📂 Project Files
+- `Customer_Shopping_Behavior_Analysis.ipynb` → Python analysis  
+- `customer_behavior_sql_queries.sql` → SQL queries  
+- `customer_shopping_behavior.csv` → Dataset  
+- `customer_behavior_dashboard.pbix` → Power BI dashboard  
+- Reports and presentation files  
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+---
 
-      - Create a database in SQL
+## 🚀 How to Run the Project
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+1. Open the Jupyter Notebook file  
+2. Run Python code for data analysis  
+3. Load data into SQL database  
+4. Execute SQL queries  
+5. Open Power BI file to view dashboard  
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+---
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+## 👨‍💻 About Me
+Hi, I’m Jayshri Satpute, an aspiring Data Analyst. I enjoy working with data, finding insights, and building dashboards using tools like Python, SQL, and Power BI.
 
+📫 GitHub: https://github.com/jayshrisatpute  
+
+---
 
 ## 📜 License
-
-MIT — feel free to fork, star, and use in your portfolio.
-
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
-
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
-
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
-
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
-
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
-
-
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+This project is licensed under the MIT License.
